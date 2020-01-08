@@ -1,0 +1,6 @@
+name = "ToleranceStack"
+uuid = "6f2d3c1a-7b1e-4b0e-9a55-1c2d3e4f5a6b"
+version = "0.1.0"
+
+[compat]
+julia = "1.10"
