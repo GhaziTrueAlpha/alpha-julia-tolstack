@@ -29,4 +29,11 @@ nominal(a::Interval) = (a.lo + a.hi) / 2
 halfwidth(a::Interval) = (a.hi - a.lo) / 2
 span(a::Interval) = a.hi - a.lo
 
+Base.:+(a::Interval, b::Interval) = Interval(a.lo + b.lo, a.hi + b.hi)
+Base.:-(a::Interval, b::Interval) = Interval(a.lo - b.hi, a.hi - b.lo)
+Base.:+(a::Interval, c::Real) = a + Interval(Float64(c), Float64(c))
+Base.:+(c::Real, a::Interval) = Interval(Float64(c), Float64(c)) + a
+Base.:-(a::Interval, c::Real) = a - Interval(Float64(c), Float64(c))
+Base.:-(c::Real, a::Interval) = Interval(Float64(c), Float64(c)) - a
+
 end
