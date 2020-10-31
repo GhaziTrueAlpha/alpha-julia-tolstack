@@ -6,3 +6,6 @@
 ## v0.5.0 — 2020-09-12
 - record Add integer powers, interval sqrt, and abs evaluation implementation notes in DEVLOG
 
+## v0.7.0 — 2020-10-31
+- polish Implement tokenizer and recursive-descent parser with stackup results implementation notes in DEVLOG
+
