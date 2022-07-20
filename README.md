@@ -4,15 +4,15 @@
 
 **Stack:** Julia
 
-**Status:** v0.7.0 development checkpoint (2020-10-31)
+**Status:** v0.10.0 development checkpoint (2022-07-20)
 
 ## Recent checkpoints
-- v0.2.0 (2020-06-28): Add interval addition, subtraction, and mixed Real promotion
-- v0.3.0 (2020-07-10): tighten Implement interval multiplication, division guards, and unary negation implementation notes in DEVLOG
-- v0.4.0 (2020-09-07): Implement interval multiplication, division guards, and unary negation
 - v0.5.0 (2020-09-12): record Add integer powers, interval sqrt, and abs evaluation implementation notes in DEVLOG
 - v0.6.0 (2020-10-22): Add integer powers, interval sqrt, and abs evaluation
 - v0.7.0 (2020-10-31): polish Implement tokenizer and recursive-descent parser with stackup results implementation notes in DEVLOG
+- v0.8.0 (2021-03-28): Implement tokenizer and recursive-descent parser with stackup results
+- v0.9.0 (2022-07-16): Add tolstack CLI that parses variable specs and prints worst-case bounds
+- v0.10.0 (2022-07-20): refine Add JSON output, help handling, and validated error exits to tolstack CLI implementation notes in...
 
 ## Next milestone
-- v0.8.0: Implement tokenizer and recursive-descent parser with stackup results
+- v0.11.0: Add JSON output, help handling, and validated error exits to tolstack CLI

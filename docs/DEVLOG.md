@@ -9,3 +9,6 @@
 ## v0.7.0 — 2020-10-31
 - polish Implement tokenizer and recursive-descent parser with stackup results implementation notes in DEVLOG
 
+## v0.10.0 — 2022-07-20
+- refine Add JSON output, help handling, and validated error exits to tolstack CLI implementation notes in...
+
