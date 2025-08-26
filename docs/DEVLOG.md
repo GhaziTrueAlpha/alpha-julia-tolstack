@@ -12,3 +12,6 @@
 ## v0.10.0 — 2022-07-20
 - refine Add JSON output, help handling, and validated error exits to tolstack CLI implementation notes in...
 
+## v0.12.0 — 2025-08-26
+- refine Add unit tests for interval arithmetic, parser precedence, and error paths implementation notes in...
+
