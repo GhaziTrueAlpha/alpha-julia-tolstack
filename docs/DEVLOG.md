@@ -15,3 +15,6 @@
 ## v0.12.0 — 2025-08-26
 - refine Add unit tests for interval arithmetic, parser precedence, and error paths implementation notes in...
 
+## v0.13.0 — 2025-09-05
+- summarize Add unit tests for interval arithmetic, parser precedence, and error paths implementation notes...
+
