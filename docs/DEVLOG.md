@@ -18,3 +18,6 @@
 ## v0.13.0 — 2025-09-05
 - summarize Add unit tests for interval arithmetic, parser precedence, and error paths implementation notes...
 
+## v0.15.0 — 2026-05-04
+- tighten Add dual-number sensitivity pass and generic parser for stacking RSS tolerance implementation...
+
