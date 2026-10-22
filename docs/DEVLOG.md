@@ -21,3 +21,6 @@
 ## v0.15.0 — 2026-05-04
 - tighten Add dual-number sensitivity pass and generic parser for stacking RSS tolerance implementation...
 
+## v0.18.0 — 2026-10-22
+- review Add RSS sensitivity unit tests and shell-level CLI regression script implementation notes in DEVLOG
+
