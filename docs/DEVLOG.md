@@ -24,3 +24,6 @@
 ## v0.18.0 — 2026-10-22
 - review Add RSS sensitivity unit tests and shell-level CLI regression script implementation notes in DEVLOG
 
+## v0.20.0 — 2026-11-29
+- clarify Guard sigma and sqrt-at-zero derivatives, bump version, extend CLI tests implementation notes in...
+

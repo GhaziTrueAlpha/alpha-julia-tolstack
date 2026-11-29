@@ -4,15 +4,15 @@
 
 **Stack:** Julia
 
-**Status:** v0.18.0 development checkpoint (2026-10-22)
+**Status:** v0.20.0 development checkpoint (2026-11-29)
 
 ## Recent checkpoints
-- v0.13.0 (2025-09-05): summarize Add unit tests for interval arithmetic, parser precedence, and error paths implementation notes...
-- v0.14.0 (2026-04-26): Add unit tests for interval arithmetic, parser precedence, and error paths
 - v0.15.0 (2026-05-04): tighten Add dual-number sensitivity pass and generic parser for stacking RSS tolerance implementation...
 - v0.16.0 (2026-09-08): Add dual-number sensitivity pass and generic parser for stacking RSS tolerance
 - v0.17.0 (2026-10-11): Expose --rss and --sigma options with sensitivity breakdown in CLI
 - v0.18.0 (2026-10-22): review Add RSS sensitivity unit tests and shell-level CLI regression script implementation notes in DEVLOG
+- v0.19.0 (2026-11-24): Add RSS sensitivity unit tests and shell-level CLI regression script
+- v0.20.0 (2026-11-29): clarify Guard sigma and sqrt-at-zero derivatives, bump version, extend CLI tests implementation notes in...
 
 ## Next milestone
-- v0.19.0: Add RSS sensitivity unit tests and shell-level CLI regression script
+- v1.0.0: Guard sigma and sqrt-at-zero derivatives, bump version, extend CLI tests
