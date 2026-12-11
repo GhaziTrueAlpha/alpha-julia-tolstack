@@ -27,3 +27,6 @@
 ## v0.20.0 — 2026-11-29
 - clarify Guard sigma and sqrt-at-zero derivatives, bump version, extend CLI tests implementation notes in...
 
+## v0.21.0 — 2026-12-11
+- document Guard sigma and sqrt-at-zero derivatives, bump version, extend CLI tests implementation notes in...
+
