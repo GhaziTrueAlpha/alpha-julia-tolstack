@@ -112,6 +112,7 @@ end
 
 function Base.sqrt(a::Dual)
     a.val < 0.0 && throw(DomainError(a.val, "sqrt of a negative value"))
+    a.val == 0.0 && any(v -> !iszero(v), values(a.grad)) && throw(DomainError(a.val, "sqrt derivative is undefined at zero"))
     scale = a.val == 0.0 ? 0.0 : 1.0 / (2.0 * sqrt(a.val))
     return Dual(sqrt(a.val), Dict{String,Float64}(k => v * scale for (k, v) in a.grad))
 end
@@ -288,7 +289,7 @@ function stackup(expr::AbstractString, vars::Dict{String,Interval})
 end
 
 function stackup_rss(expr::AbstractString, vars::Dict{String,Interval}, z::Float64 = 3.0)
-    z <= 0.0 && throw(ArgumentError("sigma multiplier z must be positive"))
+    (!isfinite(z) || z <= 0.0) && throw(ArgumentError("sigma multiplier z must be finite and positive"))
     duals = Dict{String,Dual}()
     for (k, v) in vars
         duals[k] = Dual(nominal(v), Dict{String,Float64}(k => 1.0))

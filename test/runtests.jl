@@ -61,4 +61,9 @@ end
     @test area.contributions[2].sensitivity ≈ 3.0
     @test area.rss_halfwidth ≈ 2.0 * sqrt((2.0 * 0.1)^2 + (3.0 * 0.2)^2)
     @test_throws ArgumentError stackup_rss("a", Dict("a" => symmetric(1.0, 0.1)), 0.0)
+    @test_throws ArgumentError stackup_rss("a", Dict("a" => symmetric(1.0, 0.1)), Inf)
+    @test_throws DomainError stackup_rss("sqrt(a)", Dict("a" => symmetric(0.0, 0.5)), 3.0)
+    constant = stackup_rss("sqrt(2) + a", Dict("a" => symmetric(0.0, 0.0)), 3.0)
+    @test constant.nominal ≈ sqrt(2.0)
+    @test constant.rss_halfwidth ≈ 0.0
 end
